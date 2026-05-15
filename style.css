@@ -1,0 +1,210 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1rem;
+    align-items: center;
+}
+
+.left,.right{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.left i{
+    font-size: 2rem;
+}
+
+.right{
+    width: 100%;
+}
+
+.search-bar{
+    width: 100%;
+    display: flex;
+    background-color: rgb(244, 243, 243);
+    padding: 0.5rem;
+    border-radius: 5px;
+    gap: 0.5rem;
+}
+
+.search-bar input{
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    outline: 0;
+}
+
+.address{
+    display: flex;
+    gap: 1rem;
+    border: 1px solid gray;
+    padding: 0.5rem;
+    border-radius: 6px;
+    color: gray;
+}
+
+.address input{
+    border: none;
+    outline: 0;
+}
+
+.cart,.login{
+    display: flex;
+    gap:0.5rem;
+    font-size: 1.5rem;
+    align-items: center;
+    background-color: #fec001;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+
+}
+
+.hero{
+    background-image: url('https://cheezious.com/_next/image?url=https%3A%2F%2Fs3-ap-southeast-1.amazonaws.com%2Fprod-cheezious-content%2Fbanners%2Fwebsite%2F1777899512398-Cheezious%20-%20Zalmi%20Meal%2002%20-%20Web%20Banner%20copy.jpg&w=3840&q=75');
+    height: 80vh;
+    background-size: 100% 90%;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.explore{
+    width: 60%;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+.e-bottom,.e-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.e-bottom{
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.e-card{
+    border: 2px solid orange;
+    padding: 1rem;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.e-card img{
+    margin: -1rem 0;
+}
+
+.posters{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+    padding: 2rem 0;
+    width: 60%;
+    margin: auto;
+}
+
+
+.mobile{
+    background-image: url('https://cheezious.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmobileapp.136ee6c2.png&w=3840&q=75');
+    height: 60vh;
+    width: 60%;
+    margin: auto;
+    background-size: contain;
+    position: relative;
+}
+.m-content{
+    position: absolute;
+    right: 10%;
+    top:45%;
+    
+}
+
+.m-content h2{
+    font-size: 2rem;
+}
+
+.m-content p{
+    font-size: 1rem;
+}
+
+
+
+.contact{
+    background-image: url('https://cheezious.com/_next/static/media/offer.1a1809b0.svg');
+    background-size: cover;
+    height: 80vh;
+    position: relative;
+}
+
+.c-content{
+    position: absolute;
+    top: 45%;
+    left: 10%;
+}
+
+
+.c-content h2{
+    font-size: 2rem;
+    color: orange;
+
+}
+
+.c-content p{
+    font-size: 1.5rem;
+}
+
+.c-content input{
+    width: 100%;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+}
+
+.c-content button{
+    background: linear-gradient(to right,yellow,orange);
+    padding: 0.8rem 1rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+
+.footer{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F8F8F8;
+
+}
+
+.order{
+    text-transform: uppercase;
+    padding: 0.7rem 1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: orangered;
+    color: white;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 222;
+}
+
+.f-image{
+    display: flex;
+    gap: 0.4rem;
+}
